@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>For keeps :P</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
+
+</head>
+<body class="treasure-bg">
+  <!-- TREASURE WARNING POP-UP -->
+<div id="overlay"></div>
+<div id="treasure-warning" class="warning-popup">
+  <p class="main-warning">WARNING: <br><br>Very cheesy content ahead!<br>Proceed at your own risk.</p>
+  <p class="music-reminder">Reminder: You can toggle the music on & off at the bottom-right corner.</p>
+  <button id="close-warning">Got it!</button>
+</div>
+
+  <h1 class="treasure-title">for keeps :P</h1>
+
+  <audio id="bg-music" loop>
+  <source src="audio/lovemusic.mp3" type="audio/mpeg">
+</audio>
+
+
+  <!-- MEMORY 1 -->
+  <div class="memory">
+    <img src="images/memory1.jpg" alt="Memory 1">
+    <p class="date">April 29, 2025</p>
+    <p class="desc">ajhdvfhsbbcasvfevschja</p>
+  </div>
+
+  <!-- MEMORY 2 -->
+  <div class="memory">
+    <img src="images/memory2.jpg" alt="Memory 2">
+    <p class="date">April 30, 2025</p>
+    <p class="desc">The first time we played together hahahaha</p>
+  </div>
+
+  <div class="memory">
+    <img src="images/memory3.jpg" alt="Memory 3">
+    <p class="date">June 03, 2025</p>
+    <p class="desc">Call me crazy, but this is cute</p>
+  </div>
+
+  <div class="memory">
+    <img src="images/memory4.jpg" alt="Memory 4">
+    <p class="date">May 06, 2025</p>
+    <p class="desc">Heh, nice playing chess w you :p</p>
+  </div>
+
+  <!-- MEMORY 5 : IMAGE SLIDER -->
+<div class="memory image-memory">
+  <div class="image-slider">
+    <button class="prev-image-btn" onclick="prevMemory5()">◀</button>
+    <img id="memory5Image" src="images/m5-1.jpg" alt="Memory 5 image">
+    <button class="next-image-btn" onclick="nextMemory5()">▶</button>
+  </div>
+
+  <p class="date">October 07, 2025</p>
+  <p class="desc">Just very random, calligraphy</p>
+</div>
+
+
+  <div class="memory">
+    <img src="images/memory6.jpg" alt="Memory 6">
+    <p class="date">October 13, 2025</p>
+    <p class="desc">A wiseman once said, speak your pain before it speaks for you...</p>
+  </div>
+
+  <div class="memory">
+    <img src="images/memory7.jpg" alt="Memory 7">
+    <p class="date">October 10, 2025</p>
+    <p class="desc">Nyeaah still one of my fave :p</p>
+  </div>
+
+  <div class="memory image-memory">
+  <div class="image-slider">
+    <button class="prev-image-btn" onclick="prevMemory8()">◀</button>
+    <img id="memory8Image" src="images/m8-1.jpg" alt="Memory 8 Image">
+    <button class="next-image-btn" onclick="nextMemory8()">▶</button>
+  </div>
+
+  <p class="date">May 02 & May 14, 2025</p>
+  <p class="desc">These were the first pics you sent in Insta and Mess, nature lover</p>
+</div>
+
+
+  <div class="memory image-memory">
+  <div class="image-slider">
+    <button class="prev-image-btn" onclick="prevMemory9()">◀</button>
+    <img id="memory9Image" src="images/m9-1.jpg" alt="Memory 9 Image">
+    <button class="next-image-btn" onclick="nextMemory9()">▶</button>
+  </div>
+
+  <p class="date">May 07, 2025</p>
+  <p class="desc">It still makes me feel sad that we never got to play roblox,<br>but thank you for the effort ☹️</p>
+</div>
+
+
+  <div class="memory image-memory">
+  <div class="image-slider">
+    <button class="prev-image-btn" onclick="prevMemory10()">◀</button>
+    <img id="memory10Image" src="images/m10-1.jpg" alt="Memory 10 Image">
+    <button class="next-image-btn" onclick="nextMemory10()">▶</button>
+  </div>
+
+  <p class="date">July 05, 2025</p>
+  <p class="desc">Heh, I made that wholeheartedly :P</p>
+</div>
+
+  <div class="memory">
+    <img src="images/memory11.jpg" alt="Memory 11">
+    <p class="date">October 02, 2025</p>
+    <p class="desc">asdgsdhfsrhjghaj sorry, I really find this cute so... I have to put it here too hehe
+    </p>
+  </div>
+
+ <div class="memory image-memory memory12">
+  <div class="image-slider">
+    <button class="prev-image-btn" onclick="prevMemory12()">◀</button>
+    <img id="memory12Image" src="images/m12-1.jpg" alt="Memory 12 Image">
+    <button class="next-image-btn" onclick="nextMemory12()">▶</button>
+  </div>
+
+  <p class="date">2025</p>
+  <p class="desc">Random plays with you, thank you for the random invites, I secretly love that</p>
+</div>
+
+  <div class="memory">
+    <img src="images/memory13.jpg" alt="Memory 13">
+    <p class="date">Chocolate Chip Banana Bread</p>
+    <p class="desc">Your faveeee</p>
+  </div>
+
+
+
+  <!-- MEMORY 18 : IMAGE SLIDER MEMORY -->
+<div class="memory image-memory">
+  
+  <div class="image-slider">
+    <button class="prev-image-btn" onclick="prevMemory18()">◀</button>
+    <img id="memory18Image" src="images/m18-1.jpg" alt="Memory 18 image">
+    
+    <button class="next-image-btn" onclick="nextMemory18()">▶</button>
+  </div>
+
+  <p class="date">2025</p>
+  <p class="desc">Some of the things that remind me of you</p>
+</div>
+
+
+  <!-- MEMORY 19 : MUSIC MEMORY -->
+<div class="memory music-memory">
+  <img id="albumArt" src="images/song1.jpg" alt="Song cover">
+
+  <p class="date">2025</p>
+  <p class="desc">These are some of the songs that remind me of you</p>
+
+  <p id="songTitle" class="song-title">Song Title Here</p>
+
+  <div class="music-controls">
+    <button class="pixel-btn small" onclick="prevSong()">⏮</button>
+    <button class="pixel-btn small" onclick="toggleSong()">▶</button>
+    <button class="pixel-btn small" onclick="nextSong()">⏭</button>
+  </div>
+
+  <audio id="memoryPlayer"></audio>
+</div>
+
+
+   <!-- MEMORY 20 : LETTER -->
+<div class="memory letter-memory">
+  <img 
+    src="images/envelope.jpg" 
+    alt="Letter Envelope" 
+    class="letter-envelope"
+    onclick="openMemory20Letter()"
+  />
+  <p class="date">November 27, 2025</p>
+  <p class="desc">Uhm... a letter I never got to send... </p>
+</div>
+
+ 
+
+
+  <!-- ADD MORE MEMORIES AS NEEDED -->
+
+  <div class="center">
+    <button class="pixel-btn" onclick="goHome()">back to home</button>
+  </div>
+
+  <script>
+    function goHome() {
+      window.location.href = "home.html";
+    }
+  </script>
+
+
+
+
+  <button class="music-btn" onclick="toggleMusic()">♪</button>
+
+  <script>
+const music = document.getElementById("bg-music");
+
+document.addEventListener("click", () => {
+  if (music.paused) {
+    music.volume = 0.4;
+    music.play();
+  }
+}, { once: true });
+
+function toggleMusic() {
+  if (music.paused) {
+    music.play();
+  } else {
+    music.pause();
+  }
+}
+</script>
+
+<script>
+const songs = [
+  {
+    title: "Chasing Cars",
+    src: "audio/song1.mp3",
+    img: "images/song1.jpg"
+  },
+  {
+    title: "Nothing",
+    src: "audio/song2.mp3",
+    img: "images/song2.jpg"
+  },
+  {
+    title: "Opera House",
+    src: "audio/song3.mp3",
+    img: "images/song3.jpg"
+  },
+  {
+    title: "You and Me",
+    src: "audio/song4.mp3",
+    img: "images/song4.jpg"
+  },
+  {
+    title: "Iris",
+    src: "audio/song5.mp3",
+    img: "images/song5.jpg"
+  },
+  {
+    title: "Photograph",             // NEW SONG 1
+    src: "audio/song6.mp3",
+    img: "images/song6.jpg"
+  },
+  {
+    title: "M.",           // NEW SONG 2
+    src: "audio/song7.mp3",
+    img: "images/song7.jpg"
+  }
+];
+
+let currentSong = 0;
+const player = document.getElementById("memoryPlayer");
+const titleEl = document.getElementById("songTitle");
+const albumArt = document.getElementById("albumArt");
+
+function loadSong(index) {
+  player.src = songs[index].src;
+  titleEl.textContent = songs[index].title;
+  albumArt.src = songs[index].img;
+}
+
+function toggleSong() {
+  if (player.paused) {
+    player.play();
+  } else {
+    player.pause();
+  }
+}
+
+function nextSong() {
+  player.pause();
+  currentSong = (currentSong + 1) % songs.length;
+  loadSong(currentSong);
+  player.play();
+}
+
+loadSong(currentSong);
+
+function prevSong() {
+  player.pause();
+  currentSong = (currentSong - 1 + songs.length) % songs.length; // wrap around
+  loadSong(currentSong);
+  player.play();
+}
+
+
+
+function toggleSong() {
+  // Pause background music if it’s playing
+  const bgMusic = document.getElementById("bg-music");
+  if (!bgMusic.paused) {
+    bgMusic.pause();
+  }
+
+  // Toggle memory player
+  if (player.paused) {
+    player.play();
+  } else {
+    player.pause();
+  }
+}
+
+function nextSong() {
+  const bgMusic = document.getElementById("bg-music");
+  if (!bgMusic.paused) bgMusic.pause();
+
+  player.pause();
+  currentSong = (currentSong + 1) % songs.length;
+  loadSong(currentSong);
+  player.play();
+}
+
+function prevSong() {
+  const bgMusic = document.getElementById("bg-music");
+  if (!bgMusic.paused) bgMusic.pause();
+
+  player.pause();
+  currentSong = (currentSong - 1 + songs.length) % songs.length;
+  loadSong(currentSong);
+  player.play();
+}
+
+</script>
+
+
+
+
+<script>
+function openMemory20Letter() {
+  const overlay = document.getElementById("letterOverlay");
+  overlay.style.display = "flex";
+
+  // lock background
+  document.body.classList.add("letter-open");
+}
+
+function closeMemory20Letter() {
+  const overlay = document.getElementById("letterOverlay");
+  overlay.style.display = "none";
+
+  // unlock background
+  document.body.classList.remove("letter-open");
+}
+</script>
+
+ <!-- LETTER OVERLAY -->
+  <div id="letterOverlay" class="letter-overlay">
+
+    
+      <div class="memory memory-letter">
+
+      <p>
+  thank you for the wonderful experience, believe me or not, I’ve learned a lot from you and I will forever cherish everything, good and bad times. Sana mapatawad mo ako sa pagkukulang ko. I’m just a human too, trying to figure out life. I’m so grateful sa’yo for so many things that I can’t list, hindi ko man nasasabi sa’yo nang lubusan pero I really really really am grateful for you, sa lahat lahat ng nagawa mo for me. For always trying to put up with me to playing online games with me. Sobra sobrang na aappreciate kita. I regret not showing it more than I did. And I’m sorry if it turned out this way 😕 Everyday I try my best to be better pero hindi talaga siya ganoon kadali. It takes a lot to prove oneself wrong. Pasensiya na kung na disappoint kita, I’ll take in mind ang mga nagawa kong pagkakamali to be better, as what you always push me na maging, to be kind sa sarili. Pero sana magawa mo rin sa sarili mo. I hope along the way mahanap mo ‘yong will to live and not just survive. I’ve known you for months and I’m so thankful for all those times you’ve spent with me. As I always say to you, thank you for existing. You’ve made life somehow bearable for me, although I feel sorry for not having the power to make you feel the same way. Sana ma learn mo rin in this life na there’s still hope, even the smallest of hopes. And for the last time, I want to tell you that I have loved you for who you are for the longest time. I wouldn’t let things to keep happening if I didn’t want you. Sa on and off natin, maniwala ka sa hindi, walang araw na hindi kita naiisip and how are you doing. I hope you find the courage na maging malakas at huwag panghinaan ng loob sa buhay. I am and will always be praying for your happiness and success in life. I will still root for you no matter what kasi you’ve became a part of who I am now, and you have that special place in my heart. Hindi ko ‘to sinasabi ngayon just because. I meant every words, totoo lahat ng ‘to. At sana, sana alam mo ‘yon. Thank you thank you so much for having trust with me, sobrang malaking bagay for someone like me na may trust issues 😞 For the last time, I wanna say my apologies sa shortcomings ko. Salamat sa pagiging ikaw, merwin.
+
+  <br><br>
+  
+— haynah<br>
+  
+</p>
+
+      
+      <button class="close-letter" onclick="closeMemory20Letter()">close</button>
+
+    </div>
+  </div>
+</div>
+
+
+<script>
+
+let memory18Index = 1;
+const memory18Total = 12; // total number of images
+
+function nextMemory18() {
+  memory18Index++;
+  if (memory18Index > memory18Total) memory18Index = 1;
+  document.getElementById("memory18Image").src = `images/m18-${memory18Index}.jpg`;
+}
+
+function prevMemory18() {
+  memory18Index--;
+  if (memory18Index < 1) memory18Index = memory18Total;
+  document.getElementById("memory18Image").src = `images/m18-${memory18Index}.jpg`;
+}
+
+
+
+let memory5Index = 1;
+const memory5Total = 5; // total number of images
+
+function nextMemory5() {
+  memory5Index++;
+  if (memory5Index > memory5Total) memory5Index = 1;
+  document.getElementById("memory5Image").src = `images/m5-${memory5Index}.jpg`;
+}
+
+function prevMemory5() {
+  memory5Index--;
+  if (memory5Index < 1) memory5Index = memory5Total;
+  document.getElementById("memory5Image").src = `images/m5-${memory5Index}.jpg`;
+}
+
+
+</script>
+
+<script>
+let memory8Index = 1;
+const memory8Total = 2; // total images in memory8
+
+function nextMemory8() {
+  memory8Index++;
+  if (memory8Index > memory8Total) memory8Index = 1;
+  document.getElementById("memory8Image").src = `images/m8-${memory8Index}.jpg`;
+}
+
+function prevMemory8() {
+  memory8Index--;
+  if (memory8Index < 1) memory8Index = memory8Total;
+  document.getElementById("memory8Image").src = `images/m8-${memory8Index}.jpg`;
+}
+
+</script>
+
+<script>
+let memory9Index = 1;
+const memory9Total = 2; // total images in memory9
+
+function nextMemory9() {
+  memory9Index++;
+  if (memory9Index > memory9Total) memory9Index = 1;
+  document.getElementById("memory9Image").src = `images/m9-${memory9Index}.jpg`;
+}
+
+function prevMemory9() {
+  memory9Index--;
+  if (memory9Index < 1) memory9Index = memory9Total;
+  document.getElementById("memory9Image").src = `images/m9-${memory9Index}.jpg`;
+}
+</script>
+
+
+<script>
+let memory10Index = 1;
+const memory10Total = 3; // total images in memory10
+
+function nextMemory10() {
+  memory10Index++;
+  if (memory10Index > memory10Total) memory10Index = 1;
+  document.getElementById("memory10Image").src = `images/m10-${memory10Index}.jpg`;
+}
+
+function prevMemory10() {
+  memory10Index--;
+  if (memory10Index < 1) memory10Index = memory10Total;
+  document.getElementById("memory10Image").src = `images/m10-${memory10Index}.jpg`;
+}
+</script>
+
+<script>
+let memory12Index = 1;
+const memory12Total = 6; // total images in memory12
+
+function nextMemory12() {
+  memory12Index++;
+  if (memory12Index > memory12Total) memory12Index = 1;
+  document.getElementById("memory12Image").src = `images/m12-${memory12Index}.jpg`;
+}
+
+function prevMemory12() {
+  memory12Index--;
+  if (memory12Index < 1) memory12Index = memory12Total;
+  document.getElementById("memory12Image").src = `images/m12-${memory12Index}.jpg`;
+}
+</script>
+
+
+<script>
+  window.addEventListener('load', function() {
+    const warning = document.getElementById('treasure-warning');
+    const overlay = document.getElementById('overlay');
+    const closeBtn = document.getElementById('close-warning');
+
+    // Show overlay and warning on load
+    overlay.style.display = 'block';
+    warning.style.display = 'block';
+
+    closeBtn.addEventListener('click', function() {
+      warning.style.display = 'none';
+      overlay.style.display = 'none';
+    });
+  });
+</script>
+
+
+</body>
+</html>

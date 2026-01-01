@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>mjrs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="password-bg">
+
+<div class="password-box">
+  <h1>🤍</h1>
+  <p>This space is meant for one heart only.</p>
+
+  <input type="password" id="pw" placeholder="Password">
+  <button onclick="unlock()">Enter</button>
+
+  <p id="error"></p>
+</div>
+
+<script>
+function unlock(){
+  const correct = "cestlavie.19"; // 🔒 CHANGE PASSWORD HERE
+  const input = document.getElementById("pw").value;
+
+  if(input === correct){
+    window.location.href = "home.html";
+  } else {
+    document.getElementById("error").innerText =
+      "That password doesn’t feel right.";
+  }
+}
+</script>
+
+</body>
+</html>
