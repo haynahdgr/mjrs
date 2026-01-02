@@ -6,6 +6,7 @@
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  
   <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap" rel="stylesheet">
 
 </head>
@@ -13,7 +14,7 @@
   <!-- TREASURE WARNING POP-UP -->
 <div id="overlay"></div>
 <div id="treasure-warning" class="warning-popup">
-  <p class="main-warning">WARNING: <br><br>Very cheesy content ahead!<br>Proceed at your own risk.</p>
+  <p class="main-warning">WARNING <br><br><br>Very cheesy content ahead!<br><br>Proceed at your own risk.</p>
   <p class="music-reminder">Reminder: You can toggle the music on & off at the bottom-right corner.</p>
   <button id="close-warning">Got it!</button>
 </div>
@@ -39,16 +40,18 @@
     <p class="desc">The first time we played together hahahaha</p>
   </div>
 
-  <div class="memory">
-    <img src="images/memory3.jpg" alt="Memory 3">
-    <p class="date">June 03, 2025</p>
-    <p class="desc">Call me crazy, but this is cute</p>
-  </div>
+
 
   <div class="memory">
     <img src="images/memory4.jpg" alt="Memory 4">
     <p class="date">May 06, 2025</p>
     <p class="desc">Heh, nice playing chess w you :p</p>
+  </div>
+
+   <div class="memory">
+    <img src="images/memory3.jpg" alt="Memory 3">
+    <p class="date">June 03, 2025</p>
+    <p class="desc">Call me crazy, but this is such a cutie</p>
   </div>
 
   <!-- MEMORY 5 : IMAGE SLIDER -->
@@ -108,7 +111,7 @@
   </div>
 
   <p class="date">July 05, 2025</p>
-  <p class="desc">Heh, I made that wholeheartedly :P</p>
+  <p class="desc">Heh, I made those wholeheartedly :P</p>
 </div>
 
   <div class="memory">
@@ -148,7 +151,7 @@
   </div>
 
   <p class="date">2025</p>
-  <p class="desc">Some of the things that remind me of you</p>
+  <p class="desc">Some stuffs that remind me of you</p>
 </div>
 
 
@@ -162,9 +165,9 @@
   <p id="songTitle" class="song-title">Song Title Here</p>
 
   <div class="music-controls">
-    <button class="pixel-btn small" onclick="prevSong()">⏮</button>
-    <button class="pixel-btn small" onclick="toggleSong()">▶</button>
-    <button class="pixel-btn small" onclick="nextSong()">⏭</button>
+    <button class="pixel-btn small" onclick="prevSong()">‹‹</button>
+    <button class="pixel-btn small" onclick="toggleSong()">▶︎</button>
+    <button class="pixel-btn small" onclick="nextSong()">››</button>
   </div>
 
   <audio id="memoryPlayer"></audio>
@@ -180,7 +183,7 @@
     onclick="openMemory20Letter()"
   />
   <p class="date">November 27, 2025</p>
-  <p class="desc">Uhm... a letter I never got to send... </p>
+  <p class="desc">:'(</p>
 </div>
 
  
@@ -363,8 +366,7 @@ function closeMemory20Letter() {
       <div class="memory memory-letter">
 
       <p>
-  thank you for the wonderful experience, believe me or not, I’ve learned a lot from you and I will forever cherish everything, good and bad times. Sana mapatawad mo ako sa pagkukulang ko. I’m just a human too, trying to figure out life. I’m so grateful sa’yo for so many things that I can’t list, hindi ko man nasasabi sa’yo nang lubusan pero I really really really am grateful for you, sa lahat lahat ng nagawa mo for me. For always trying to put up with me to playing online games with me. Sobra sobrang na aappreciate kita. I regret not showing it more than I did. And I’m sorry if it turned out this way 😕 Everyday I try my best to be better pero hindi talaga siya ganoon kadali. It takes a lot to prove oneself wrong. Pasensiya na kung na disappoint kita, I’ll take in mind ang mga nagawa kong pagkakamali to be better, as what you always push me na maging, to be kind sa sarili. Pero sana magawa mo rin sa sarili mo. I hope along the way mahanap mo ‘yong will to live and not just survive. I’ve known you for months and I’m so thankful for all those times you’ve spent with me. As I always say to you, thank you for existing. You’ve made life somehow bearable for me, although I feel sorry for not having the power to make you feel the same way. Sana ma learn mo rin in this life na there’s still hope, even the smallest of hopes. And for the last time, I want to tell you that I have loved you for who you are for the longest time. I wouldn’t let things to keep happening if I didn’t want you. Sa on and off natin, maniwala ka sa hindi, walang araw na hindi kita naiisip and how are you doing. I hope you find the courage na maging malakas at huwag panghinaan ng loob sa buhay. I am and will always be praying for your happiness and success in life. I will still root for you no matter what kasi you’ve became a part of who I am now, and you have that special place in my heart. Hindi ko ‘to sinasabi ngayon just because. I meant every words, totoo lahat ng ‘to. At sana, sana alam mo ‘yon. Thank you thank you so much for having trust with me, sobrang malaking bagay for someone like me na may trust issues 😞 For the last time, I wanna say my apologies sa shortcomings ko. Salamat sa pagiging ikaw, merwin.
-
+  Thank you for everything you did for me, guaranteed that you are truly appreciated, and believe me or not, I’ve learned a lot from you and I will forever cherish everything, good and bad times. Sana mapatawad mo ako sa pagkukulang ko. I’m just a human too, trying to figure out life. I’m so grateful sa’yo for so many things that I can’t list. Hindi ko man nasasabi sa’yo nang lubusan pero I really really really am grateful for you, sa lahat lahat ng nagawa mo for me. From always trying to put up with me to playing online games with me. Sobra sobrang na a-appreciate kita. I regret not showing it more than I did. And I’m sorry if it turned out this way 😕 Everyday I try my best to be better pero hindi talaga siya ganoon kadali... it takes time. It takes a lot to prove oneself wrong. Pasensiya na kung na disappoint kita, I’ll keep in mind ang mga nagawa kong pagkakamali to be better, just like what you always push me na maging—to be kind sa sarili. Pero sana magawa mo rin sa sarili mo. I hope along the way mahanap mo ‘yong will to live and not just survive. I’ve known you for months and I’m so thankful for all those times you’ve spent with me. As I always say to you, thank you for existing. You’ve made life somehow bearable for me, although I feel sorry for not having the power to make you feel the same way. Sana ma learn mo rin in this life na there’s still hope, even the smallest kind of hope. And for the last time, I want to tell you that I have loved you for who you are for the longest time. I wouldn’t have let things to keep happening if I didn’t want you. Sa on and off natin, maniwala ka man o hindi, walang araw na hindi kita naiisip and how you are doing. I hope you find the courage na maging malakas at huwag panghinaan ng loob sa buhay. I am and will always be praying for your happiness and success in life. I will still root for you no matter what kasi you’ve became a part of who I am now, and you have that special place in my heart. Hindi ko ‘to sinasabi ngayon just because. I mean every word, totoo lahat ng ‘to. At sana, sana alam mo ‘yon. Thank you so much for having trust with me, you are so appreciated. For the last time, I wanna say my apologies sa shortcomings ko. Salamat sa pagiging ikaw, Merwin.
   <br><br>
   
 — haynah<br>

@@ -214,11 +214,13 @@ body {
 
 /* Description (SOFT, NON-PIXEL) */
 .desc {
-  font-family: 'Pacifico', cursive;
-  font-size: 18px;
+  font-family: 'Patrick Hand', cursive !important;
+  font-size: 20px;
   line-height: 1.6;
   color: #1e293b;
 }
+
+
 
 /* Music buttons */
 .music-btn {
@@ -457,7 +459,14 @@ body.letter-open {
   .image-memory img,
   .memory.memory12 .image-slider img { width: 90%; height: auto; max-height: 250px; }
   .next-image-btn, .prev-image-btn { font-size: 22px; }
-  .desc { font-size: 16px; line-height: 1.5; }
+  
+  .desc {
+    font-family: 'Patrick Hand', cursive !important; /* force Pacifico */
+    font-size: 20px;   /* keep smaller size for mobile */
+    line-height: 1.6;
+  }
+
+
   .date { font-size: 8px; }
   .music-btn { font-size: 16px; padding: 8px 12px; bottom: 15px; right: 15px; }
   .music-btn-inline { font-size: 10px; padding: 8px 12px; }
